@@ -1,0 +1,93 @@
+{
+  "balance_note": "All reputation changes and thresholds are temporary prototype values; faction relation status follows Storm design v11 and remains separate from player reputation.",
+  "reputation_min": -100,
+  "reputation_max": 100,
+  "recruitment_threshold": 30,
+  "reputation_on_member_kill": -12,
+  "reputation_on_enemy_kill": 8,
+  "reputation_on_join_enemy": -20,
+  "factions": [
+    {
+      "id": "glen",
+      "name": "글렌",
+      "enemy_factions": [
+        "gandharva",
+        "ure"
+      ]
+    },
+    {
+      "id": "gandharva",
+      "name": "건달바 악단",
+      "enemy_factions": [
+        "glen"
+      ]
+    },
+    {
+      "id": "silver_scale",
+      "name": "은저울",
+      "enemy_factions": []
+    },
+    {
+      "id": "ure",
+      "name": "우레",
+      "enemy_factions": [
+        "glen"
+      ],
+      "roaming_individual": true,
+      "public_relation": false
+    }
+  ],
+  "starting_status": "무소속",
+  "starting_rank": "",
+  "join_rank": "일개병사",
+  "relationship_thresholds": {
+    "hostile_max": -31,
+    "neutral_min": -30,
+    "neutral_max": 59,
+    "allied_min": 60
+  },
+  "initial_relations": [
+    {
+      "a": "glen",
+      "b": "gandharva",
+      "score": -45,
+      "status": "적대",
+      "basis": "공개 관계 R"
+    },
+    {
+      "a": "glen",
+      "b": "silver_scale",
+      "score": 25,
+      "status": "중립",
+      "basis": "공개 관계 R"
+    },
+    {
+      "a": "gandharva",
+      "b": "silver_scale",
+      "score": -20,
+      "status": "중립",
+      "basis": "공개 관계 R"
+    },
+    {
+      "a": "glen",
+      "b": "ure",
+      "score": -45,
+      "status": "적대",
+      "basis": "우레의 눈길"
+    },
+    {
+      "a": "gandharva",
+      "b": "ure",
+      "score": 35,
+      "status": "중립",
+      "basis": "우레의 눈길"
+    },
+    {
+      "a": "silver_scale",
+      "b": "ure",
+      "score": -10,
+      "status": "중립",
+      "basis": "우레의 눈길"
+    }
+  ]
+}

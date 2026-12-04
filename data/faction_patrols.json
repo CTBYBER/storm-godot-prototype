@@ -1,0 +1,58 @@
+{
+  "group_size": 4,
+  "patrol_speed": 1.15,
+  "gather_seconds": 2.5,
+  "gather_resource": 1,
+  "encounter_radius": 2.8,
+  "encounter_cooldown": 8.0,
+  "player_radius": 2.5,
+  "player_attack_damage": 3,
+  "player_attack_cooldown": 1.5,
+  "player_reaction_thresholds": {
+    "hostile_max": -31,
+    "greet_min": 60
+  },
+  "battle_resource_reward": 3,
+  "battle_resource_loss": 2,
+  "settlement_resource_thresholds": [10, 25],
+  "settlement_max_level": 3,
+  "settlement_initial_resources": 0,
+  "max_members_per_group": 6,
+  "time_scale": 1.0,
+  "battle_reputation_reward": 3,
+  "battle_reputation_loss": -3,
+  "factions": [
+    {
+      "id": "glen",
+      "home": [-7.0, -4.5],
+      "resource": [-1.0, -0.5],
+      "color": "#8D5541",
+      "vp_weights": {"land": 0.8, "people": 0.8, "valor": 0.5},
+      "combat_strength": 1.0
+    },
+    {
+      "id": "gandharva",
+      "home": [7.0, -4.5],
+      "resource": [1.0, -0.5],
+      "color": "#5475A5",
+      "vp_weights": {"land": 0.6, "people": 1.4, "valor": 0.6},
+      "combat_strength": 1.0
+    },
+    {
+      "id": "silver_scale",
+      "home": [-7.0, 5.8],
+      "resource": [7.0, 5.8],
+      "color": "#B59B51",
+      "vp_weights": {"land": 0.5, "people": 0.5, "valor": 0.3},
+      "combat_strength": 1.0
+    },
+    {
+      "id": "ure",
+      "home": [7.0, 5.8],
+      "resource": [0.0, 1.5],
+      "color": "#75658E",
+      "vp_weights": {"land": 0.0, "people": 0.0, "valor": 2.0},
+      "combat_strength": 1.25
+    }
+  ]
+}

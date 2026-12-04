@@ -1,0 +1,40 @@
+{
+  "balance_note": "All combat values in this prototype are temporary and require owner approval before first-release balancing.",
+  "enemies": [
+    {
+      "id": "GLEN_EARTHHAND",
+      "faction_id": "glen",
+      "name": "흙손",
+      "role": "근접 수습",
+      "health": 24,
+      "move_speed": 1.7,
+      "attack_range": 1.35,
+      "attack_damage": 3,
+      "attack_cooldown": 1.8,
+      "color": "#6E4B33",
+      "accent": "#9E2F28",
+      "attack_style": "melee",
+      "target_body_part": "torso"
+    },
+    {
+      "id": "GLEN_SEEDCASTER",
+      "faction_id": "glen",
+      "name": "씨뿌리개",
+      "role": "원거리 구역",
+      "health": 18,
+      "move_speed": 1.25,
+      "attack_range": 5.5,
+      "attack_damage": 2,
+      "attack_cooldown": 2.5,
+      "color": "#DCD6C8",
+      "accent": "#E8977A",
+      "attack_style": "seed_throw",
+      "target_body_part": "left_arm"
+    }
+  ],
+  "faction_rule": {
+    "id": "death_leaves_seed_breath",
+    "label": "글렌 적은 쓰러질 때 주변에 씨숨을 남긴다.",
+    "temporary_seed_breath": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "api_base": "https://patch.gg/api/v1",
+  "allowed_licenses": ["CC0-1.0", "CC-BY-4.0"],
+  "preferred_license": "CC0-1.0",
+  "variant_priority": ["src", "web"],
+  "forbidden_variants": ["preview"],
+  "forbidden_compression": ["meshopt"],
+  "block_ai_generated": true,
+  "install_root": "assets/third_party/patch",
+  "manifest_path": "assets/third_party/patch/patch_assets.json",
+  "credits_file": "CREDITS_patch.md",
+  "temp_root": "tmp/patch",
+  "godot_project_dir": "tmp/patch/proj",
+  "search_page_limit": 10,
+  "search_cache": false,
+  "max_adds_per_window": 3,
+  "add_window_seconds": 3600
+}

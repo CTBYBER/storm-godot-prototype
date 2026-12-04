@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "contract": "HQ3757-patch-asset-manifest",
+  "config": {
+    "api_base": "https://patch.gg/api/v1",
+    "allowed_licenses": [
+      "CC0-1.0",
+      "CC-BY-4.0"
+    ],
+    "preferred_license": "CC0-1.0",
+    "variant_priority": [
+      "src",
+      "web"
+    ],
+    "forbidden_variants": [
+      "preview"
+    ],
+    "forbidden_compression": [
+      "meshopt"
+    ],
+    "block_ai_generated": true,
+    "install_root": "assets/third_party/patch",
+    "manifest_path": "assets/third_party/patch/patch_assets.json",
+    "credits_file": "CREDITS_patch.md",
+    "temp_root": "tmp/patch",
+    "godot_project_dir": "tmp/patch/proj",
+    "search_page_limit": 10,
+    "search_cache": false,
+    "max_adds_per_window": 3,
+    "add_window_seconds": 3600
+  },
+  "assets": {
+    "polyhaven:old_stone_wall": {
+      "id": "polyhaven:old_stone_wall",
+      "type": "material",
+      "variant": "web",
+      "version": "6a5a052810d1776847a9d13a8047d7646963372e",
+      "license": "CC0-1.0",
+      "credit": "\"Old Stone Wall\" by Charlotte Baglioni (Poly Haven, https://polyhaven.com/a/old_stone_wall), licensed CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). Changed by Patch: 1K JPEG maps selected, credit added to each file.",
+      "source_url": "https://polyhaven.com/a/old_stone_wall",
+      "ai": false,
+      "downloaded_at": "2026-11-11T13:34:45Z",
+      "files": [
+        {
+          "role": "baseColor",
+          "name": "old_stone_wall_baseColor.jpg",
+          "local_path": "res://assets/third_party/patch/polyhaven__old_stone_wall/old_stone_wall_baseColor.jpg",
+          "sha256": "abf65048f12fc79a80b1ac6a39a4d0e82ea0868960c0992639fbb3cb36338133",
+          "size": 880698
+        },
+        {
+          "role": "normal",
+          "name": "old_stone_wall_normal.jpg",
+          "local_path": "res://assets/third_party/patch/polyhaven__old_stone_wall/old_stone_wall_normal.jpg",
+          "sha256": "82d6dd6bc06571d1ffb279e9b2f0fe944ea21e8e9d70d5b0532f2df048e5e249",
+          "size": 1187138
+        },
+        {
+          "role": "roughness",
+          "name": "old_stone_wall_roughness.jpg",
+          "local_path": "res://assets/third_party/patch/polyhaven__old_stone_wall/old_stone_wall_roughness.jpg",
+          "sha256": "fb7ab41fe58a60d16dc0472d678ef02f637d1d4c3f197d92426e617a9b87e6be",
+          "size": 234191
+        },
+        {
+          "role": "ao",
+          "name": "old_stone_wall_ao.jpg",
+          "local_path": "res://assets/third_party/patch/polyhaven__old_stone_wall/old_stone_wall_ao.jpg",
+          "sha256": "99d3090d6dc8925e7585f2380796a73c9f31cb00cf0d6fab56f56b75ea18dac5",
+          "size": 586416
+        },
+        {
+          "role": "displacement",
+          "name": "old_stone_wall_displacement.jpg",
+          "local_path": "res://assets/third_party/patch/polyhaven__old_stone_wall/old_stone_wall_displacement.jpg",
+          "sha256": "5735e43481643ea29e8d02d68268b22f87c0cb4ac4de7e2ad2b64bb6393817bc",
+          "size": 275381
+        },
+        {
+          "role": "arm",
+          "name": "old_stone_wall_arm.jpg",
+          "local_path": "res://assets/third_party/patch/polyhaven__old_stone_wall/old_stone_wall_arm.jpg",
+          "sha256": "5158df48b25fcca5b34cc975ba40556a2fc0c9e705b4f5fdf6812dfad9b0fc38",
+          "size": 563782
+        }
+      ]
+    },
+    "kaykit:halloween/tree_dead_large.gltf": {
+      "id": "kaykit:halloween/tree_dead_large.gltf",
+      "type": "model",
+      "variant": "src",
+      "version": "6dc69bf6b2fa766a985754f35ec6a0324090e6c6",
+      "license": "CC0-1.0",
+      "credit": "\"Tree dead large\" by Kay Lousberg (KayKit, https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/tree_dead_large.gltf), licensed CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). Changed by Patch: re-packed GLB, pivot moved to the bottom centre, credit added to the file, scaled ×0.75 to real-world size (calibrated on its coffin (3 units long, 2.25 m), on KayKit's character scale).",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/tree_dead_large.gltf",
+      "ai": false,
+      "downloaded_at": "2026-11-11T12:30:47Z",
+      "files": [
+        {
+          "role": "model",
+          "name": "tree_dead_large.glb",
+          "local_path": "res://assets/third_party/patch/kaykit__halloween__tree_dead_large.gltf/tree_dead_large.glb",
+          "sha256": "2381647138f5f692ba6d1525381ea6c6032525190ddc2c29af46d1d697060cdb",
+          "size": 23676
+        }
+      ]
+    },
+    "polyhaven:dead_tree_trunk_02": {
+      "id": "polyhaven:dead_tree_trunk_02",
+      "type": "model",
+      "variant": "web",
+      "version": "0f6fb24c57fc368a36a02efe96bd2e838320575b",
+      "license": "CC0-1.0",
+      "credit": "\"Dead Tree Trunk 02\" by Jenelle van Heerden and Rico Cilliers (Poly Haven, https://polyhaven.com/a/dead_tree_trunk_02), licensed CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). Changed by Patch: packed the 1K glTF into one GLB, pivot moved to the bottom centre, credit added to the file, simplified LODs added.",
+      "source_url": "https://polyhaven.com/a/dead_tree_trunk_02",
+      "ai": false,
+      "downloaded_at": "2026-11-11T13:34:58Z",
+      "files": [
+        {
+          "role": "model",
+          "name": "dead_tree_trunk_02.glb",
+          "local_path": "res://assets/third_party/patch/polyhaven__dead_tree_trunk_02/dead_tree_trunk_02.glb",
+          "sha256": "f0fa0ab767aa5268a4f4c4fe76cfdb9236ffd1bdda942dd2d7c01115ea07a84a",
+          "size": 4906604
+        }
+      ]
+    },
+    "polyhaven:cobblestone_street_night": {
+      "id": "polyhaven:cobblestone_street_night",
+      "type": "hdri",
+      "variant": "web",
+      "version": "022731d00fd7fd9c0a79e174eb0bfb4c61342889",
+      "license": "CC0-1.0",
+      "credit": "\"Cobblestone Street Night\" by Greg Zaal and Jenelle van Heerden (Poly Haven, https://polyhaven.com/a/cobblestone_street_night), licensed CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). Changed by Patch: 1K HDR selected, tonemapped JPEG background added, credit added to each file.",
+      "source_url": "https://polyhaven.com/a/cobblestone_street_night",
+      "ai": false,
+      "downloaded_at": "2026-11-11T13:35:08Z",
+      "files": [
+        {
+          "role": "environment",
+          "name": "cobblestone_street_night_1k.hdr",
+          "local_path": "res://assets/third_party/patch/polyhaven__cobblestone_street_night/cobblestone_street_night_1k.hdr",
+          "sha256": "5af1e0804d10ef90be6a1025dd592be60111e77da7b5381e80deb70e96108ce9",
+          "size": 1760504
+        },
+        {
+          "role": "background",
+          "name": "cobblestone_street_night_background.jpg",
+          "local_path": "res://assets/third_party/patch/polyhaven__cobblestone_street_night/cobblestone_street_night_background.jpg",
+          "sha256": "d69f751275baae0b3df78633d0546f8c3b9d5926e6b4143dfd2e03d5785deada",
+          "size": 130908
+        }
+      ]
+    }
+  }
+}

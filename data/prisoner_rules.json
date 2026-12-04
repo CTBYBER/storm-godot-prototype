@@ -1,0 +1,10 @@
+{
+  "escape_base_chance": 0.42,
+  "escape_injury_penalty_per_part": 0.055,
+  "escape_min_chance": 0.12,
+  "escape_max_chance": 0.78,
+  "ransom_wood_by_faction": {"glen":4,"gandharva":3,"silver_scale":5,"ure":6},
+  "reputation_release_min": 30,
+  "release_reputation_cost": 10,
+  "camp_exit_offset": [5.0,0.05,5.0]
+}

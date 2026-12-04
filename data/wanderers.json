@@ -1,0 +1,7 @@
+{
+  "wanderers": [
+    {"id":"hae-won","name":"해원","title":"떠돌이 약초꾼","position":[-8.0,0.05,2.0],"cost":2,"weapon_id":"W_환도","weapon_skill":2,"skills":{"toughness":2,"running":3},"temperament":"신중함","color":"#547c69"},
+    {"id":"dol-soe","name":"돌쇠","title":"장터 품팔이","position":[8.0,0.05,1.0],"cost":3,"weapon_id":"W_장창","weapon_skill":3,"skills":{"toughness":3,"running":1},"temperament":"의리","color":"#9a6944"},
+    {"id":"yeon-hwa","name":"연화","title":"산길 길잡이","position":[-8.0,0.05,7.0],"cost":4,"weapon_id":"W_활","weapon_skill":3,"skills":{"toughness":1,"running":4},"temperament":"호기심","color":"#8d5a69"}
+  ]
+}

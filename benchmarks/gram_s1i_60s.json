@@ -1,0 +1,37 @@
+{
+	"bench_seconds": 60.0,
+	"direction_seconds": 15.0,
+	"directions": [
+		{
+			"direction_deg": 0,
+			"frames": 2423,
+			"mean_fps": 202.398823850233,
+			"one_percent_low_fps": 180.0
+		},
+		{
+			"direction_deg": 90,
+			"frames": 2418,
+			"mean_fps": 201.838260681746,
+			"one_percent_low_fps": 180.0
+		},
+		{
+			"direction_deg": 180,
+			"frames": 2398,
+			"mean_fps": 200.12456723227,
+			"one_percent_low_fps": 180.0
+		},
+		{
+			"direction_deg": 270,
+			"frames": 2401,
+			"mean_fps": 200.476914126348,
+			"one_percent_low_fps": 180.0
+		}
+	],
+	"engine": "Godot 4.7.2",
+	"pass": true,
+	"screenshots": "res://screenshots/s1i_angle_000.png,s1i_angle_090.png,s1i_angle_180.png,s1i_angle_270.png",
+	"shadow_map_px": 1024,
+	"toon_outline": true,
+	"worst_1_percent_low_fps": 180.0,
+	"worst_mean_fps": 200.12456723227
+}

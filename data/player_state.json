@@ -1,0 +1,27 @@
+{
+  "start": {
+    "status": "무소속",
+    "affiliation": "",
+    "rank": "",
+    "items": 3,
+    "skills": {
+      "weapon": 1,
+      "toughness": 1,
+      "running": 1
+    }
+  },
+  "body_parts": {
+    "head": { "label": "머리", "max_health": 30 },
+    "torso": { "label": "몸통", "max_health": 60 },
+    "left_arm": { "label": "왼팔", "max_health": 35 },
+    "right_arm": { "label": "오른팔", "max_health": 35 },
+    "left_leg": { "label": "왼다리", "max_health": 40 },
+    "right_leg": { "label": "오른다리", "max_health": 40 }
+  },
+  "knockdown": { "recovery_seconds": 5.0 },
+  "skill_progression": {
+    "weapon": { "xp_per_level": 5, "max_level": 20 },
+    "toughness": { "xp_per_level": 5, "max_level": 20 },
+    "running": { "seconds_per_level": 15, "max_level": 20 }
+  }
+}

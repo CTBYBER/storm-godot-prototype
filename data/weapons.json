@@ -1,0 +1,32 @@
+{
+  "weapons": [
+    {
+      "id": "W_환도", "name": "환도", "role": "근접 딜·기동", "color": "#65c9d9", "uses_arm": "right",
+      "basic": {"name": "삼연 베기", "kind": "melee_combo", "power": 3, "range": 2.8},
+      "q": {"name": "비껴베기", "kind": "dash_slash", "power": 5, "range": 4.5, "cooldown": 4.0},
+      "e": {"name": "되받아치기", "kind": "parry", "power": 6, "range": 3.0, "cooldown": 7.0},
+      "ultimate": {"name": "칠성 잇기", "kind": "ultimate_placeholder", "enabled": false}
+    },
+    {
+      "id": "W_장창", "name": "장창", "role": "탱·제어", "color": "#e8bd69", "uses_arm": "both",
+      "basic": {"name": "긴 찌르기", "kind": "melee_pierce", "power": 4, "range": 4.0},
+      "q": {"name": "곧은 찌름", "kind": "line_thrust", "power": 7, "range": 7.0, "cooldown": 5.0},
+      "e": {"name": "창벽", "kind": "guard_wall", "power": 2, "range": 2.5, "cooldown": 8.0},
+      "ultimate": {"name": "진문 세우기", "kind": "ultimate_placeholder", "enabled": false}
+    },
+    {
+      "id": "W_활", "name": "활", "role": "원거리 딜·조준", "color": "#8dd28a", "uses_arm": "both",
+      "basic": {"name": "조준 단발", "kind": "ranged_shot", "power": 4, "range": 12.0},
+      "q": {"name": "숨고르기", "kind": "aimed_shot", "power": 8, "range": 18.0, "cooldown": 5.0},
+      "e": {"name": "갈래화살", "kind": "spread_shot", "power": 3, "range": 10.0, "cooldown": 7.0},
+      "ultimate": {"name": "먼빛 꿰기", "kind": "ultimate_placeholder", "enabled": false}
+    },
+    {
+      "id": "W_접선", "name": "접선", "role": "지원·제어", "color": "#c4a4ed", "uses_arm": "left",
+      "basic": {"name": "펼침 타격", "kind": "fan_strike", "power": 3, "range": 3.2},
+      "q": {"name": "바람 가르기", "kind": "wind_pulse", "power": 5, "range": 5.0, "cooldown": 4.0},
+      "e": {"name": "가림막", "kind": "wind_guard", "power": 1, "range": 3.5, "cooldown": 8.0},
+      "ultimate": {"name": "난화진", "kind": "ultimate_placeholder", "enabled": false}
+    }
+  ]
+}
